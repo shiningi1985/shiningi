@@ -154,7 +154,7 @@ const App: React.FC = () => {
               <h4 className="text-sm font-bold uppercase tracking-widest text-neutral-500">Connect</h4>
               <div className="flex flex-col space-y-4">
                 <a href="#" className="flex items-center gap-2 hover:text-neutral-400 transition-colors">
-                  <Mail size={18} /> hello@shiningi.com
+                  <Mail size={18} /> a@shiningi.com
                 </a>
                 <a href="#" className="flex items-center gap-2 hover:text-neutral-400 transition-colors">
                   <Instagram size={18} /> @shiningi_studio
@@ -168,7 +168,7 @@ const App: React.FC = () => {
 
           <div className="flex flex-col md:flex-row justify-between items-end border-t border-neutral-800 pt-8 text-xs text-neutral-600 uppercase tracking-widest">
             <div>
-              &copy; 2024 Shiningi Studio. All rights reserved.
+              &copy; 2025 Shiningi Studio. All rights reserved.
             </div>
             <div className="flex gap-6 mt-4 md:mt-0">
               <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
